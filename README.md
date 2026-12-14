@@ -70,3 +70,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 59 | 소계와 총계가 있는 보고서 (ROLLUP 대체, UNION ALL 소계·총계 행, 정렬용 level 열, 지역 비중, 합계 열·행 교차표) (완료) |
 | 60 | 쉼표 문자열 행으로 펼치기 (INSTR·SUBSTR, 재귀 CTE 분리, 값별 인원 집계, 쉼표 개수로 개수 세기, 모두 보유 조건 HAVING) (완료) |
 | 61 | JOIN 합계 부풀림 (팬아웃, 1:N 다중 조인, 먼저 집계 후 조인, SUM(DISTINCT) 함정, 행 수 점검) (완료) |
+| 62 | 외래 키의 삭제·수정 동작 (ON DELETE CASCADE·SET NULL·RESTRICT, ON UPDATE CASCADE, 삭제 영향 확인) (완료) |
