@@ -73,3 +73,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 62 | 외래 키의 삭제·수정 동작 (ON DELETE CASCADE·SET NULL·RESTRICT, ON UPDATE CASCADE, 삭제 영향 확인) (완료) |
 | 63 | 생성 열 (GENERATED ALWAYS AS, VIRTUAL·STORED, 자동 계산, ALTER TABLE 열 추가, 생성 열 인덱스) (완료) |
 | 64 | 임시 테이블 (CREATE TEMPORARY TABLE AS SELECT, 중간 결과 재사용, 뷰·CTE와 차이, 세션 범위, DROP) (완료) |
+| 65 | 원하는 순서대로 정렬하기 (ORDER BY CASE, 중요도 순, NULL 맨 뒤, 특정 값 우선, 순서표 조인) (완료) |
