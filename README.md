@@ -74,3 +74,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 63 | 생성 열 (GENERATED ALWAYS AS, VIRTUAL·STORED, 자동 계산, ALTER TABLE 열 추가, 생성 열 인덱스) (완료) |
 | 64 | 임시 테이블 (CREATE TEMPORARY TABLE AS SELECT, 중간 결과 재사용, 뷰·CTE와 차이, 세션 범위, DROP) (완료) |
 | 65 | 원하는 순서대로 정렬하기 (ORDER BY CASE, 중요도 순, NULL 맨 뒤, 특정 값 우선, 순서표 조인) (완료) |
+| 66 | 있으면 수정, 없으면 추가 (UPSERT, ON CONFLICT DO NOTHING·DO UPDATE, excluded, 재고 입고 누적, 방문 횟수 세기) (완료) |
