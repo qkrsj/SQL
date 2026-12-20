@@ -76,3 +76,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 65 | 원하는 순서대로 정렬하기 (ORDER BY CASE, 중요도 순, NULL 맨 뒤, 특정 값 우선, 순서표 조인) (완료) |
 | 66 | 있으면 수정, 없으면 추가 (UPSERT, ON CONFLICT DO NOTHING·DO UPDATE, excluded, 재고 입고 누적, 방문 횟수 세기) (완료) |
 | 67 | 지우지 않고 지운 것처럼 처리하기 (논리 삭제, deleted_at, IS NULL 조회, 복구, 뷰로 감추기, 오래된 행 물리 삭제) (완료) |
+| 68 | 데이터가 바뀌면 자동으로 실행하기 (트리거, AFTER·BEFORE, NEW·OLD, 재고 자동 차감, 가격 변경 이력, WHEN 조건, RAISE로 차단) (완료) |
