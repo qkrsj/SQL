@@ -78,3 +78,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 67 | 지우지 않고 지운 것처럼 처리하기 (논리 삭제, deleted_at, IS NULL 조회, 복구, 뷰로 감추기, 오래된 행 물리 삭제) (완료) |
 | 68 | 데이터가 바뀌면 자동으로 실행하기 (트리거, AFTER·BEFORE, NEW·OLD, 재고 자동 차감, 가격 변경 이력, WHEN 조건, RAISE로 차단) (완료) |
 | 69 | 상위 몇 %인지 구하기 (PERCENT_RANK, CUME_DIST, 상위 N% 추출, 반별 PARTITION BY, 상위 비율 등급 CASE WHEN) (완료) |
+| 70 | 실행 계획 읽기와 복합 인덱스 설계 (EXPLAIN, SCAN·SEARCH, 컬럼 순서 등호→범위, leftmost prefix, 커버링 인덱스, 함수로 인한 인덱스 무력화) (완료) |
