@@ -80,3 +80,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 69 | 상위 몇 %인지 구하기 (PERCENT_RANK, CUME_DIST, 상위 N% 추출, 반별 PARTITION BY, 상위 비율 등급 CASE WHEN) (완료) |
 | 70 | 실행 계획 읽기와 복합 인덱스 설계 (EXPLAIN, SCAN·SEARCH, 컬럼 순서 등호→범위, leftmost prefix, 커버링 인덱스, 함수로 인한 인덱스 무력화) (완료) |
 | 71 | JSON 데이터 다루기 (json_extract, json_each 배열 펼치기, json_group_array·object, json_set·json_remove, 생성 열 인덱스, 빈 배열 LEFT JOIN) (완료) |
+| 72 | 겹치는 기간 찾기와 이중 예약 방지 (구간 겹침 조건, 셀프 조인, 윈도우 함수로 구간 병합, 실제 점유 일수, 겹침 방지 트리거) (완료) |
