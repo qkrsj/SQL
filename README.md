@@ -81,3 +81,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 70 | 실행 계획 읽기와 복합 인덱스 설계 (EXPLAIN, SCAN·SEARCH, 컬럼 순서 등호→범위, leftmost prefix, 커버링 인덱스, 함수로 인한 인덱스 무력화) (완료) |
 | 71 | JSON 데이터 다루기 (json_extract, json_each 배열 펼치기, json_group_array·object, json_set·json_remove, 생성 열 인덱스, 빈 배열 LEFT JOIN) (완료) |
 | 72 | 겹치는 기간 찾기와 이중 예약 방지 (구간 겹침 조건, 셀프 조인, 윈도우 함수로 구간 병합, 실제 점유 일수, 겹침 방지 트리거) (완료) |
+| 73 | 동시 수정 충돌 막기 (갱신 손실 재현, 원자적 상대 갱신, 조건부 UPDATE로 재고 초과 판매 방지, 낙관적 락 version 컬럼, changes() 충돌 감지, 비관적 락 방언) (완료) |
