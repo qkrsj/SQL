@@ -87,3 +87,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 76 | 서브쿼리 재작성과 실행 계획 비교 (상관 서브쿼리 → 윈도우·집계 JOIN, 고객별 최근 주문, NOT IN의 NULL 함정과 NOT EXISTS·LEFT JOIN, EXPLAIN QUERY PLAN 읽기, 동점 처리 차이) (완료) |
 | 77 | 정규화와 이상 현상 (함수 종속, 갱신·삭제·삽입 이상 재현, HAVING COUNT(DISTINCT)로 종속 위반 탐지, 3NF 분해, 양방향 EXCEPT 무손실 검증, 외래 키) (완료) |
 | 78 | 복식부기 원장 정합성과 역분개 (차변=대변 HAVING 검증, 시산표, 계정 유형별 잔액 CASE, SUM OVER 누적 잔액, reversal_of 역분개 쌍 검증, 유효 전표 뷰, 확정 시 균형 강제 트리거) (완료) |
+| 79 | 중복 레코드 탐지와 안전한 병합 (LOWER(TRIM) 정규화 키, ROW_NUMBER·FIRST_VALUE 대표 행 선정, dup_map 매핑 테이블, 자식 행 재연결, COALESCE 속성 병합, 합계·고아 행 검증, 식 UNIQUE 인덱스, rowid로 완전 중복 제거, MySQL 1093 우회) (완료) |
