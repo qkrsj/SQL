@@ -89,3 +89,4 @@ SQL 기초부터 매일 한 파일씩 연습하는 저장소입니다.
 | 78 | 복식부기 원장 정합성과 역분개 (차변=대변 HAVING 검증, 시산표, 계정 유형별 잔액 CASE, SUM OVER 누적 잔액, reversal_of 역분개 쌍 검증, 유효 전표 뷰, 확정 시 균형 강제 트리거) (완료) |
 | 79 | 중복 레코드 탐지와 안전한 병합 (LOWER(TRIM) 정규화 키, ROW_NUMBER·FIRST_VALUE 대표 행 선정, dup_map 매핑 테이블, 자식 행 재연결, COALESCE 속성 병합, 합계·고아 행 검증, 식 UNIQUE 인덱스, rowid로 완전 중복 제거, MySQL 1093 우회) (완료) |
 | 80 | 트랜잭션 격리 수준과 쓰기 왜곡 (더티·반복 불가·팬텀 읽기, 스냅샷 격리의 한계, 쓰기 왜곡 재현, 조건부 UPDATE, 충돌 물질화와 CHECK 제약, UPDATE OR IGNORE, 방언별 격리 수준 차이) (완료) |
+| 81 | 커버링·부분·표현식 인덱스와 sargable 조건 (EXPLAIN QUERY PLAN으로 SCAN vs SEARCH 비교, COVERING INDEX, 컬럼에 함수 씌우기 vs 반열린 구간, LOWER() 표현식 인덱스, WHERE 조건 부분 인덱스, 중복 인덱스 정리, 방언별 INCLUDE·함수 인덱스) (완료) |
